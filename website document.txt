@@ -1,0 +1,454 @@
+Brand color—-----------> #F66207 ORANGE and #0A117B BLUE #WHITE
+Github email/username: symbrazgobal@gmail.com
+Github Password: 3Z@Sym2026%
+SYMBRAZ GLOBAL
+Website: symbraz.com
+Tagline: Sustainable Global Partnerships.
+1. WEBSITE PURPOSE
+Build a simple, modern, professional website that introduces Symbraz Global, showcases our services, promotes our paid technology training programmes, attracts corporate training clients, and allows visitors to contact us or apply to become professional mentors.
+The website should be easy to navigate, mobile responsive, fast, and easy to update.
+The website does not need an LMS, payment system, user accounts, or complex dashboards at this stage.
+SYMBRAZ GLOBAL LIMITED
+Complete Website Content
+Tagline: Sustainable Global Partnership
+1. HOME
+Hero Section
+Sustainable Global Partnership
+Symbraz Global provides practical technology training and corporate capacity development designed to help individuals and organisations build relevant digital capabilities.
+We connect people, knowledge and technology to create opportunities for professional development, organisational growth and sustainable impact.
+Buttons: Explore Our Training | Corporate Training | About Symbraz
+Building Digital Capabilities for a Changing World
+Symbraz Global is a technology and capacity development company committed to equipping individuals and organisations with the knowledge, skills and capabilities required to thrive in an increasingly digital world.
+Through practical technology education, customised corporate training and professional collaboration, we help people develop relevant skills and enable organisations to strengthen their digital capabilities.
+Our approach combines practical learning, industry knowledge and strategic partnerships to support meaningful professional and organisational growth.
+Button: Learn More About Us
+What We Do
+Technology Training
+We provide practical, structured technology training that helps individuals develop relevant digital skills, strengthen their technical knowledge and prepare for opportunities in the technology industry.
+Button: Explore Training
+Corporate Training
+We design and deliver customised technology and digital capacity development programmes to help organisations improve workforce capabilities and adapt to changing technological demands.
+Button: Request Corporate Training
+Professional Mentor Network
+We connect learners and professionals with experienced mentors who provide guidance, knowledge sharing and professional development support.
+Button: Become a Mentor
+Technology Solutions
+We explore and develop technology-driven solutions that address practical challenges and support improved productivity, efficiency and digital transformation.
+Button: Explore Our Work
+Strategic Partnerships
+We collaborate with organisations, institutions, professionals and development partners to expand access to technology, knowledge and opportunities.
+Button: Partner With Us
+Technology Areas We Focus On
+Our training and capacity development programmes cover relevant and emerging areas of technology.
+Data Analytics
+Data Science
+Artificial Intelligence
+Machine Learning
+AI Agents and Automation
+Software Development
+Web Development
+Digital Data Collection
+ODK and KoboToolbox
+Generative AI
+Digital Productivity
+Cloud Technology
+Cybersecurity
+Button: Explore All Training Areas
+Why Choose Symbraz Global?
+Practical Learning
+Our programmes emphasise hands-on learning, practical exercises and real-world applications.
+Relevant Technology Skills
+We focus on technology areas that support professional development and organisational needs.
+Industry Knowledge
+Our programmes draw on professional experience and practical industry knowledge.
+Professional Mentorship
+We promote knowledge sharing and professional guidance through experienced mentors.
+Flexible Learning
+We support different learning formats to accommodate individuals and organisations.
+Strategic Collaboration
+We work with partners and professionals to expand opportunities and improve access to technology education.
+Our Learning Approach
+Learn. Apply. Grow.
+Learn
+Build a strong foundation through structured learning sessions, guided instruction and relevant learning materials.
+Practise
+Apply your knowledge through practical exercises, assignments and real-world projects.
+Connect
+Engage with professionals, mentors and other learners to exchange knowledge and develop meaningful connections.
+Grow
+Strengthen your capabilities, build your portfolio and prepare for new professional opportunities.
+Corporate Training
+Build a More Capable Workforce
+Technology continues to change how organisations operate. Equip your workforce with relevant digital capabilities through customised corporate training programmes designed around your organisational needs.
+Button: Request Corporate Training
+Partnerships
+Let's Build Opportunities Together
+We believe collaboration creates opportunities for growth. We welcome partnerships with organisations, institutions, professionals and technology stakeholders interested in advancing digital capabilities and sustainable development.
+Button: Become a Partner
+Final Call to Action
+Your Next Step Starts With the Right Skills.
+Explore technology training opportunities, strengthen your professional capabilities or work with us to develop your organisation's digital capacity.
+Buttons: Explore Training | Contact Us
+2. ABOUT US
+About Symbraz Global
+Building Digital Capabilities. Creating Opportunities.
+Symbraz Global is a technology and capacity development company focused on empowering individuals and organisations through practical technology education, corporate training and professional collaboration.
+We recognise the importance of digital capabilities in today's economy. Our work focuses on making relevant technology knowledge more accessible while helping organisations develop the skills and systems required to respond to changing technological demands.
+Through structured training programmes, customised organisational development and professional networks, we support individuals and institutions as they pursue growth and innovation.
+Our Mission
+To develop digital capabilities and strengthen organisational capacity through practical technology education, professional collaboration and innovative solutions.
+Our Vision
+To become a globally recognised technology and capacity development company advancing digital skills, innovation and sustainable growth.
+Our Core Values
+Innovation
+We encourage new ideas, continuous improvement and practical approaches to solving problems.
+Excellence
+We uphold professional standards in our programmes, services and partnerships.
+Integrity
+We value honesty, transparency, accountability and responsible conduct.
+Collaboration
+We believe meaningful progress comes through knowledge sharing and strategic partnerships.
+Growth
+We support continuous learning, professional development and organisational improvement.
+Sustainability
+We promote solutions and capacity development approaches that support long-term value.
+Our Philosophy
+We believe technology creates greater value when people have the knowledge and capabilities to use it effectively.
+Our work therefore focuses on connecting technology, skills and systems to create opportunities for individuals, organisations and communities.
+3. SERVICES
+Our Services
+Symbraz Global provides technology training, corporate capacity development and professional collaboration services designed to support individuals and organisations.
+Technology Training
+We deliver practical technology training programmes that help individuals develop relevant digital skills and build professional capabilities.
+Our training areas include Data Analytics, Data Science, Artificial Intelligence, Machine Learning, AI Agents and Automation, Software Development, Web Development, Digital Data Collection, Generative AI, Cloud Technology and Cybersecurity.
+Button: Explore Technology Training
+Corporate Training
+We design customised technology training and capacity development programmes for organisations seeking to strengthen workforce capabilities.
+Our corporate programmes are adapted to organisational goals, industry requirements, workforce needs and operational priorities.
+Button: Request Corporate Training
+Professional Mentor Network
+We connect individuals with experienced professionals who provide mentorship, career guidance, technical knowledge and professional development support.
+Button: Become a Mentor
+Technology Solutions
+We explore and develop technology-driven solutions that address practical challenges and support improved organisational processes, productivity and digital transformation.
+Button: Contact Our Team
+Strategic Partnerships
+We collaborate with organisations, institutions, businesses and professionals to create opportunities for knowledge exchange, training delivery, innovation and sustainable growth.
+Button: Explore Partnerships
+4. TECHNOLOGY TRAINING
+Technology Training That Moves You Forward
+Develop practical digital skills through structured technology training programmes designed to support your professional growth.
+Whether you are starting your technology journey, strengthening your existing skills or exploring emerging technologies, Symbraz Global provides learning opportunities that connect knowledge with practical application.
+Button: Explore Available Programmes
+Our Training Categories
+Data Analytics
+Learn how to collect, organise, analyse and interpret data to support informed decision-making.
+Data Science
+Develop the knowledge and practical skills required to work with data, apply analytical methods and build data-driven solutions.
+Artificial Intelligence
+Understand AI concepts, applications and tools used to solve practical problems across different industries.
+Machine Learning
+Learn how machine learning models work, how to prepare data and how to develop predictive solutions.
+AI Agents and Automation
+Understand how AI agents and automation systems support task execution, workflows and organisational productivity.
+Software Development
+Build technical skills in designing, developing, testing and maintaining software applications.
+Web Development
+Learn how to build responsive websites and web applications using relevant web technologies.
+Digital Data Collection
+Develop practical skills in digital data collection, survey design, mobile data gathering and field data management.
+ODK and KoboToolbox
+Learn how to design digital forms, deploy surveys, collect field data and manage digital data collection workflows using ODK and KoboToolbox.
+Generative AI
+Learn how to use generative AI tools for content creation, research, productivity and problem-solving.
+Digital Productivity
+Develop skills in digital tools and workflows that improve professional efficiency and collaboration.
+Cloud Technology
+Understand cloud computing concepts, services and infrastructure used to support modern digital systems.
+Cybersecurity
+Develop an understanding of digital security principles, online safety and methods for protecting information systems.
+Explore Our Training Programmes
+Each available programme will provide information about:
+Programme overview.
+Learning objectives.
+Who should apply.
+Prerequisites.
+Skills participants will acquire.
+Curriculum and modules.
+Programme duration.
+Training format.
+Programme schedule.
+Start and end dates.
+Training fee.
+Registration deadline.
+Certificate information, where applicable.
+Programme Status: Registration Open | Coming Soon | Registration Closed | Ongoing | Completed
+Button: View Programme | Register Now
+5. CORPORATE TRAINING
+Corporate Training and Digital Capacity Development
+Equip Your Workforce for the Digital Future.
+Technology continues to transform how organisations operate. Symbraz Global works with organisations to design and deliver customised technology training programmes based on their workforce requirements, institutional objectives and operational needs.
+Our approach focuses on practical learning and relevant technology applications that support organisational development.
+Our Corporate Training Areas
+Data Analytics and Data Management.
+Data Science.
+Artificial Intelligence.
+AI Agents and Automation.
+Machine Learning.
+Software Development.
+Digital Transformation.
+Digital Data Collection.
+Generative AI and Workplace Productivity.
+Cloud Technology
+Digital Tools and Collaboration.
+Training Delivery Formats
+Physical classroom training.
+Virtual training.
+Hybrid training.
+In-house organisational training.
+Workshops and bootcamps.
+Short professional development programmes.
+Customised capacity development programmes.
+Who We Work With
+Private companies.
+Government institutions.
+Non-governmental organisations.
+Development organisations.
+Educational institutions.
+Startups and technology companies.
+Professional associations.
+Public and private sector teams.
+Our Corporate Training Process
+Understand Your Needs
+We engage with your organisation to understand its goals, workforce requirements and training needs.
+Design the Programme
+We develop a customised training plan based on the organisation's needs.
+Deliver the Training
+We deliver the programme through an agreed training format and schedule.
+Review and Evaluate
+We assess learning outcomes and gather feedback to support continuous improvement.
+Build a More Capable Workforce
+Tell us about your organisation and the skills your workforce needs. Our team will work with you to explore a suitable training programme.
+Button: Submit Corporate Training Enquiry
+6. BECOME A MENTOR
+Share Your Knowledge. Shape Professional Growth.
+Symbraz Global is building a network of experienced professionals who are committed to sharing knowledge, guiding learners and supporting professional development.
+We welcome professionals with relevant industry experience and expertise who are interested in mentoring individuals, sharing practical knowledge and contributing to a growing professional community.
+Why Become a Mentor?
+Share your professional experience and knowledge.
+Support the development of emerging professionals.
+Connect with learners and other experienced professionals.
+Contribute to technology and professional capacity development.
+Expand your professional network.
+Participate in knowledge-sharing opportunities.
+Areas of Mentorship
+Data Analytics.
+Data Science.
+Artificial Intelligence.
+Machine Learning.
+Software Development.
+Web Development.
+Cloud Technology.
+Business and Entrepreneurship.
+Product Management.
+Digital Transformation.
+Career Development.
+Technology Leadership.
+Become a Mentor
+We welcome applications from experienced professionals interested in contributing their expertise to our growing network.
+Mentor Application Form
+Full Name.
+Email Address.
+Phone Number.
+Country of Residence.
+Current Professional Title.
+Organisation or Company.
+Area of Expertise.
+Years of Professional Experience.
+LinkedIn Profile.
+Portfolio or Personal Website.
+Short Professional Biography.
+Mentorship Interests.
+Preferred Mentorship Format.
+CV or Professional Portfolio.
+Consent to the mentor application terms and privacy policy.
+Button: Submit Mentor Application
+Confirmation Message:
+Thank you for your interest in joining the Symbraz Global Mentor Network. Your application has been received. Our team will review your submission and contact you regarding the next steps.
+7. PARTNERSHIPS
+Building Partnerships That Create Opportunities
+At Symbraz Global, we believe collaboration is essential to expanding access to technology, knowledge and professional opportunities.
+We welcome partnerships with organisations, institutions, businesses, technology companies, development organisations and professionals interested in advancing digital capabilities and sustainable growth.
+Partnership Opportunities
+Technology Partnerships
+Collaboration with technology companies, developers and digital service providers.
+Training Partnerships
+Working with institutions and organisations to design, deliver and expand technology training programmes.
+Institutional Partnerships
+Collaborating with educational institutions, government agencies and professional bodies.
+Corporate Partnerships
+Working with businesses and organisations seeking to strengthen digital capacity.
+Programme Partnerships
+Collaborating on technology education, skills development and professional development initiatives.
+Knowledge and Mentorship Partnerships
+Connecting professionals, experts and mentors with learners and organisations.
+Why Partner With Symbraz Global?
+Access to technology training and capacity development opportunities.
+Opportunities to collaborate on practical programmes.
+Knowledge exchange and professional networking.
+Joint programme development and delivery.
+Opportunities to support digital skills development.
+Access to a growing network of professionals and learners.
+Let's Explore a Partnership
+Tell us about your organisation and the type of collaboration you have in mind. Our team will review your enquiry and get in touch.
+Button: Discuss a Partnership
+8. ORBIT
+Coming soon 
+
+9. INSIGHTS AND NEWS
+Insights, Ideas and Updates
+Explore insights, educational resources, technology updates and company news from Symbraz Global.
+Our content is designed to encourage learning, share knowledge and provide useful information on technology, digital skills, professional development and organisational growth.
+Content Categories
+Technology.
+Artificial Intelligence.
+Data Science and Analytics.
+Software Development.
+Digital Skills.
+Corporate Training.
+Professional Development.
+Company News.
+Events and Programmes.
+Industry Insights.
+Featured Articles
+Explore our latest articles, updates and educational resources.
+Each article includes a title, featured image, introduction, full content, author, publication date, category and social sharing options.
+Newsletter
+Stay Connected With Symbraz Global.
+Receive updates on technology training, professional development opportunities, company news and relevant industry insights.
+Fields: Name | Email Address
+Button: Subscribe
+10. CAREERS
+Build Your Future With Symbraz Global.
+We believe in the value of talent, collaboration and continuous development.
+Symbraz Global welcomes individuals who are interested in contributing to technology education, organisational development, innovation and professional collaboration.
+Explore available opportunities to work, learn and grow with us.
+Opportunity Categories
+Full-time positions.
+Part-time positions.
+Contract opportunities.
+Internship opportunities.
+Volunteer opportunities.
+Professional collaboration opportunities.
+Explore Available Opportunities
+Each opportunity provides details about the position, department, location, employment type, application deadline and requirements.
+Buttons: View Details | Apply Now
+11. CONTACT US
+Let's Start a Conversation.
+Whether you are interested in our training programmes, corporate services, mentorship network or partnership opportunities, we would like to hear from you.
+Contact our team and let us know how we can work together.
+Contact Information
+Email: info@symbraz.com
+Phone:  +2348122222060
+Address: Hafsat Plaza, Constitution Road, Kaduna North Nigeria
+Social Media: to be provided 
+WhatsApp: +2348122222060
+Send Us a Message
+Use the form below to contact our team.
+Contact Form
+Full Name.
+Email Address.
+Phone Number.
+Organisation, optional.
+Enquiry Type.
+Subject.
+Message.
+Enquiry Type Options:
+Technology Training.
+Corporate Training.
+Mentorship.
+Partnership.
+Technology Solutions.
+Careers.
+Orbit.
+General Enquiry.
+Other.
+Button: Send Message
+Confirmation Message:
+Thank you for contacting Symbraz Global. Your message has been received. Our team will get back to you as soon as possible.
+12. FOOTER CONTENT
+Symbraz Global
+Sustainable Global Partnership
+Symbraz Global provides practical technology training and corporate capacity development designed to help individuals and organisations build relevant digital capabilities.
+Systems. Scale. Sustainability.
+Quick Links
+Home.
+About Us.
+Services.
+Technology Training.
+Corporate Training.
+Become a Mentor.
+Partnerships.
+Insights.
+Careers.
+Contact Us.
+Our Product
+Orbit-coming soon
+Legal
+Privacy Policy.
+Terms of Use.
+Cookie Policy.
+Follow Us
+Connect with Symbraz Global through our official social media platforms.
+Copyright © 2026 Symbraz Global Limited. All rights reserved.
+13. PRIVACY POLICY
+Privacy Policy
+Symbraz Global Limited respects the privacy of visitors, learners, applicants, mentors, partners and other individuals who interact with our website.
+We collect personal information when individuals submit enquiries, register for training programmes, apply to become mentors, submit career applications or subscribe to our communications.
+The information we collect may include names, email addresses, phone numbers, organisation details, professional information and other details voluntarily submitted through our website.
+We use collected information to:
+Respond to enquiries.
+Process training registrations.
+Review mentor applications.
+Process career applications.
+Communicate programme updates.
+Manage partnerships.
+Improve our services.
+Send newsletters where users have subscribed.
+We take appropriate measures to protect personal information against unauthorised access, disclosure, alteration or loss.
+We do not sell personal information. Information may be shared with relevant service providers where necessary to operate our website and deliver requested services, subject to appropriate safeguards.
+Individuals may contact us to request access to, correction of or other appropriate action concerning their personal information.
+For privacy-related enquiries, contact us through our official company email address.
+14. TERMS OF USE
+Terms of Use
+Welcome to the Symbraz Global website.
+By accessing or using this website, you agree to comply with these terms.
+The website provides information about Symbraz Global, its technology training programmes, corporate services, mentorship opportunities, partnerships and related activities.
+All website content, including text, graphics, logos, designs and other materials, belongs to Symbraz Global Limited or its respective rights holders unless otherwise stated.
+Visitors agree to:
+Provide accurate information when submitting forms.
+Use the website for lawful purposes.
+Avoid unauthorised access to website systems.
+Respect intellectual property rights.
+Avoid activities that disrupt website operations.
+Information about training programmes, fees, schedules and availability is subject to change.
+Submitting an enquiry does not automatically guarantee admission, employment, mentorship acceptance or partnership approval.
+Symbraz Global reserves the right to update website content, services and these terms where necessary.
+For questions concerning these terms, contact Symbraz Global through its official contact channels.
+15. COOKIE POLICY
+Cookie Policy
+The Symbraz Global website may use cookies and similar technologies to improve website functionality, understand visitor interactions and support website performance.
+Cookies are small files stored on a visitor's device when they access a website.
+We may use cookies for:
+Website functionality.
+User experience improvement.
+Website traffic analysis.
+Performance monitoring.
+Understanding visitor behaviour.
+Visitors should be provided with appropriate information and consent options for cookies where required.
+Users can also manage cookies through their browser settings.
+For questions about our use of cookies, contact Symbraz Global through the official company email address.
+Central Brand Message
+Symbraz Global develops digital capabilities through practical technology education, corporate training and professional collaboration.
+Sustainable Global Partnership
+
