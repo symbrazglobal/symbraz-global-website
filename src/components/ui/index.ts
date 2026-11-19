@@ -13,3 +13,4 @@ export * from "./Textarea";
 export * from "./Select";
 export * from "./Container";
 export * from "./SectionHeader";
+export * from "./PageHero";
