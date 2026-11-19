@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Symbraz Global Limited — Global CSS
+   Brand Design System: docs/DESIGN_SYSTEM.md
+   --------------------------------------------------------------------------- */
+
+/* ---------------------------------------------------------------------------
+   1. Tailwind CSS v4 Theme Tokens (@theme)
+   Brand Design System: docs/DESIGN_SYSTEM.md §1 & §2
+   --------------------------------------------------------------------------- */
+@theme {
+  /* Primary Brand */
+  --color-brand-orange: #f66207;
+  --color-brand-orange-hover: #df5404;
+  --color-brand-orange-tint: #fff7ed;
+  --color-brand-blue: #0a117b;
+  --color-brand-blue-dark: #060a4a;
+  --color-brand-blue-tint: #eef2ff;
+
+  /* Neutrals */
+  --color-canvas-white: #ffffff;
+  --color-slate-dark: #0f172a;
+  --color-slate-muted: #475569;
+  --color-slate-border: #e2e8f0;
+  --color-slate-light: #f8fafc;
+
+  /* Typography Scale */
+  --font-heading: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ---------------------------------------------------------------------------
+   2. Base Styles
+   IMPORTANT (Tailwind CSS v4): utilities live in `@layer utilities`, and any
+   UNLAYERED rule beats every layered rule regardless of specificity. All
+   element-level defaults below therefore sit inside `@layer base` so that
+   utility classes (text-white, font-extrabold, h-10, rounded-full,
+   focus:not-sr-only, ...) can override them as intended.
+   --------------------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    font-size: 16px;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-slate-dark);
+    background-color: var(--color-canvas-white);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Typography defaults */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    color: var(--color-slate-dark);
+    line-height: 1.25;
+    font-weight: 700;
+  }
+
+  p {
+    line-height: 1.6;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Focus visible — accessible brand-orange focus ring (WCAG 2.1 AA).
+     Components that draw their own ring add `focus-visible:outline-none`,
+     which now correctly overrides this default. */
+  :focus-visible {
+    outline: 2px solid var(--color-brand-orange);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   3. Reduced Motion — Respect user preferences (WCAG 2.1 / FRD §18.2)
+   Intentionally UNLAYERED: it must win over every utility class.
+   --------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* NOTE: the former custom `.sr-only` rule was removed. It was unlayered, so it
+   overrode Tailwind's `focus:not-sr-only` and kept the skip link invisible
+   when focused. Tailwind v4 already ships `sr-only` / `not-sr-only`. */
+
+/* ---------------------------------------------------------------------------
+   4. Scroll Reveal (see src/components/ui/Reveal.tsx)
+   Subtle fade-and-rise, played once when an element first enters the viewport.
+   The hidden state is only ever applied by JavaScript (data-reveal="hidden"),
+   so server-rendered content stays visible if JS or animations don't run.
+   Only opacity + transform are animated -> no layout shift.
+   --------------------------------------------------------------------------- */
+@keyframes reveal-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@layer components {
+  .reveal[data-reveal="hidden"] {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+
+  .reveal[data-reveal="shown"] {
+    animation: reveal-rise 600ms cubic-bezier(0.22, 1, 0.36, 1)
+      var(--reveal-delay, 0ms) backwards;
+  }
+}
+
+/* Reduced motion: always visible immediately, never animated. */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal[data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}

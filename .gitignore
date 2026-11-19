@@ -56,3 +56,10 @@ Desktop.ini
 # Agent & workspace cache
 .gemini/
 
+# Internal development documentation
+/GEMINI.md
+/FRD.md
+/docs/
+
+# Original source document (contains sensitive information)
+/website document.txt
