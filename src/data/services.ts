@@ -11,7 +11,7 @@
  * does not exist yet. Flip a flag to `true` in the same change that ships its
  * destination page:
  *   - technology-training          -> /training      (Phase 3b — ENABLED)
- *   - corporate-training           -> /corporate     (Phase 3c)
+ *   - corporate-training           -> /corporate     (Phase 3c-1 — ENABLED)
  *   - professional-mentor-network  -> /mentors       (Phase 4)
  *   - technology-solutions         -> /contact       (Phase 3c, Contact page)
  *   - strategic-partnerships       -> /partnerships  (Phase 4)
@@ -60,7 +60,7 @@ export const SERVICE_MODULES: readonly ServiceModule[] = [
       "We design customised technology training and capacity development programmes for organisations seeking to strengthen workforce capabilities. Our corporate programmes are adapted to organisational goals, industry requirements, workforce needs and operational priorities.",
     icon: Building2,
     cta: { label: "Request Corporate Training", href: "/corporate" },
-    live: false,
+    live: true,
   },
   {
     id: "professional-mentor-network",
