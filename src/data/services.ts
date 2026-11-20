@@ -12,7 +12,7 @@
  * destination page:
  *   - technology-training          -> /training      (Phase 3b — ENABLED)
  *   - corporate-training           -> /corporate     (Phase 3c-1 — ENABLED)
- *   - professional-mentor-network  -> /mentors       (Phase 4)
+ *   - professional-mentor-network  -> /mentors       (Phase 4a — ENABLED)
  *   - technology-solutions         -> /contact       (Phase 3c, Contact page)
  *   - strategic-partnerships       -> /partnerships  (Phase 4)
  */
@@ -69,7 +69,7 @@ export const SERVICE_MODULES: readonly ServiceModule[] = [
       "We connect individuals with experienced professionals who provide mentorship, career guidance, technical knowledge and professional development support.",
     icon: Users,
     cta: { label: "Become a Mentor", href: "/mentors" },
-    live: false,
+    live: true,
   },
   {
     id: "technology-solutions",
