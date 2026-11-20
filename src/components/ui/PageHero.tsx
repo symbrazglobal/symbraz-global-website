@@ -10,6 +10,7 @@
  * Orange is used only for the non-text accent bar.
  */
 
+import type { ReactNode } from "react";
 import { Container } from "./Container";
 
 export interface PageHeroProps {
@@ -19,9 +20,16 @@ export interface PageHeroProps {
   tagline?: string;
   /** Optional introductory paragraph */
   description?: string;
+  /** Optional slot below the description, e.g. a hero action button */
+  children?: ReactNode;
 }
 
-export function PageHero({ title, tagline, description }: PageHeroProps) {
+export function PageHero({
+  title,
+  tagline,
+  description,
+  children,
+}: PageHeroProps) {
   return (
     <section
       aria-labelledby="page-hero-heading"
@@ -48,6 +56,11 @@ export function PageHero({ title, tagline, description }: PageHeroProps) {
             <p className="mt-5 text-base leading-relaxed text-[#475569] sm:text-lg">
               {description}
             </p>
+          )}
+          {children && (
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              {children}
+            </div>
           )}
         </div>
       </Container>

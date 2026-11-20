@@ -10,7 +10,7 @@
  * only rendered when `live` is true — so the page never links to a route that
  * does not exist yet. Flip a flag to `true` in the same change that ships its
  * destination page:
- *   - technology-training          -> /training      (Phase 3b)
+ *   - technology-training          -> /training      (Phase 3b — ENABLED)
  *   - corporate-training           -> /corporate     (Phase 3c)
  *   - professional-mentor-network  -> /mentors       (Phase 4)
  *   - technology-solutions         -> /contact       (Phase 3c, Contact page)
@@ -51,7 +51,7 @@ export const SERVICE_MODULES: readonly ServiceModule[] = [
       "We deliver practical technology training programmes that help individuals develop relevant digital skills and build professional capabilities across 13 technology domains.",
     icon: GraduationCap,
     cta: { label: "Explore Technology Training", href: "/training" },
-    live: false,
+    live: true,
   },
   {
     id: "corporate-training",
