@@ -14,7 +14,7 @@
  *   - corporate-training           -> /corporate     (Phase 3c-1 — ENABLED)
  *   - professional-mentor-network  -> /mentors       (Phase 4a — ENABLED)
  *   - technology-solutions         -> /contact       (Phase 3c, Contact page)
- *   - strategic-partnerships       -> /partnerships  (Phase 4)
+ *   - strategic-partnerships       -> /partnerships  (Phase 4b — ENABLED)
  */
 
 import {
@@ -87,6 +87,6 @@ export const SERVICE_MODULES: readonly ServiceModule[] = [
       "We collaborate with organisations, institutions, businesses and professionals to create opportunities for knowledge exchange, training delivery, innovation and sustainable growth.",
     icon: Handshake,
     cta: { label: "Explore Partnerships", href: "/partnerships" },
-    live: false,
+    live: true,
   },
 ];
