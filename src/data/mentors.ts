@@ -64,5 +64,5 @@ export const MENTOR_APPLICATION = {
   description:
     "Complete the official application form to join the Symbraz Global mentor network.",
   cta: { label: "Apply to Become a Mentor" },
-  live: false,
+  live: true,
 } as const;
