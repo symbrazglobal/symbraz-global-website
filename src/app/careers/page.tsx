@@ -108,7 +108,10 @@ export default function CareersPage() {
                 <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-[#475569]">
                   {TALENT_INVITATION.bodyPrefix}
                   <a
-                    href={`mailto:${CONTACT.EMAIL}`}
+                    href={CONTACT.EMAIL_COMPOSE_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Email ${CONTACT.EMAIL} (opens in a new tab)`}
                     className="font-semibold text-[#0A117B] underline underline-offset-4 hover:text-[#060A4A]"
                   >
                     {CONTACT.EMAIL}
@@ -116,7 +119,10 @@ export default function CareersPage() {
                   {TALENT_INVITATION.bodySuffix}
                 </p>
                 <LinkButton
-                  href={`mailto:${CONTACT.EMAIL}`}
+                  href={CONTACT.EMAIL_COMPOSE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${TALENT_INVITATION.cta.label} (opens in a new tab)`}
                   variant="secondary"
                   size="lg"
                   leftIcon={<Mail size={18} />}

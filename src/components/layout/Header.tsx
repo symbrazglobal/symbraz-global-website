@@ -562,8 +562,10 @@ export function Header() {
                     <span>WhatsApp: {CONTACT.PHONE_DISPLAY}</span>
                   </a>
                   <a
-                    href={`mailto:${CONTACT.EMAIL}`}
-                    aria-label={`Email us at ${CONTACT.EMAIL}`}
+                    href={CONTACT.EMAIL_COMPOSE_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Email us at ${CONTACT.EMAIL} (opens in a new tab)`}
                     className="flex items-center gap-3 px-4 py-2.5 rounded-lg text-xs sm:text-sm font-medium text-[#475569] hover:text-[#0A117B] hover:bg-[#EEF2FF] transition-colors"
                   >
                     <Mail

@@ -49,6 +49,13 @@ export const CONTACT = {
    * Form dispatch must be tested once the mailbox is confirmed active.
    */
   EMAIL: "info@symbraz.com",
+  /**
+   * Gmail compose link for the official email (CEO-specified URL). Opening it in
+   * a new tab starts a Gmail compose window addressed to EMAIL. Use this for
+   * every clickable email reference instead of a mailto: link.
+   */
+  EMAIL_COMPOSE_URL:
+    "https://mail.google.com/mail/?view=cm&fs=1&to=info@symbraz.com",
   ADDRESS: "Hafsat Plaza, Constitution Road, Kaduna North, Nigeria",
   ADDRESS_SHORT: "Kaduna North, Nigeria",
 } as const;

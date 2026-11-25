@@ -42,7 +42,10 @@ export default function FoundationPage() {
               Return to Homepage
             </LinkButton>
             <LinkButton
-              href={`mailto:${CONTACT.EMAIL}?subject=Symbraz%20Global%20Foundation%20Inquiry`}
+              href={`${CONTACT.EMAIL_COMPOSE_URL}&su=Symbraz%20Global%20Foundation%20Inquiry`}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Contact Team (opens in a new tab)"
               variant="outline"
               size="md"
               leftIcon={<Mail size={16} />}

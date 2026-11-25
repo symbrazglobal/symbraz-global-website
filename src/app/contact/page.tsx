@@ -163,7 +163,13 @@ export default function ContactPage() {
                   Email
                 </h3>
                 <p className="break-words text-base leading-relaxed">
-                  <a href={`mailto:${CONTACT.EMAIL}`} className={linkClass}>
+                  <a
+                    href={CONTACT.EMAIL_COMPOSE_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Email ${CONTACT.EMAIL} (opens in a new tab)`}
+                    className={linkClass}
+                  >
                     {CONTACT.EMAIL}
                   </a>
                 </p>

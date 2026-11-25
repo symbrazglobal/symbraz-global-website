@@ -7,7 +7,7 @@
  *
  * - Renders the page's single <h1> (via PageHero) inside <main id="main-content">.
  * - Narrow measure (max-w-3xl) for comfortable reading; light background.
- * - The `{{email}}` token in the copy becomes a mailto link to CONTACT.EMAIL.
+ * - The `{{email}}` token in the copy becomes a link (Gmail compose, new tab) for CONTACT.EMAIL.
  * - No headings, dates or other text are added beyond the approved content.
  */
 
@@ -26,7 +26,10 @@ function renderText(text: string) {
       {part}
       {index < parts.length - 1 && (
         <a
-          href={`mailto:${CONTACT.EMAIL}`}
+          href={CONTACT.EMAIL_COMPOSE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Email ${CONTACT.EMAIL} (opens in a new tab)`}
           className="font-semibold text-[#0A117B] underline underline-offset-4 hover:text-[#060A4A]"
         >
           {CONTACT.EMAIL}

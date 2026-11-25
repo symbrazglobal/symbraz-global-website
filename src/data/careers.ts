@@ -53,5 +53,5 @@ export const TALENT_INVITATION = {
     "Professionals who are interested in future opportunities are invited to submit their CV and profile to ",
   bodySuffix: " for future consideration.",
   cta: { label: "Email Your CV" },
-  live: false,
+  live: true,
 } as const;

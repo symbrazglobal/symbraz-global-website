@@ -132,9 +132,11 @@ export function Footer() {
               </p>
               <p>
                 <a
-                  href={`mailto:${CONTACT.EMAIL}`}
+                  href={CONTACT.EMAIL_COMPOSE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:text-white transition-colors"
-                  aria-label={`Email us at ${CONTACT.EMAIL}`}
+                  aria-label={`Email us at ${CONTACT.EMAIL} (opens in a new tab)`}
                 >
                   {CONTACT.EMAIL}
                 </a>

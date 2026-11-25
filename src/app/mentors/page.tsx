@@ -136,6 +136,7 @@ export default function MentorsPage() {
                   rel="noopener noreferrer"
                   variant="secondary"
                   size="lg"
+                  className="max-sm:px-4"
                   aria-label={`${MENTOR_APPLICATION.cta.label} (opens in a new tab)`}
                   rightIcon={<ExternalLink size={16} />}
                 >

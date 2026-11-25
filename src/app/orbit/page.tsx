@@ -38,7 +38,10 @@ export default function OrbitPage() {
               Return to Homepage
             </LinkButton>
             <LinkButton
-              href={`mailto:${CONTACT.EMAIL}?subject=Symbraz%20Orbit%20Updates`}
+              href={`${CONTACT.EMAIL_COMPOSE_URL}&su=Symbraz%20Orbit%20Updates`}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Request Updates (opens in a new tab)"
               variant="outline"
               size="md"
               leftIcon={<Mail size={16} />}
