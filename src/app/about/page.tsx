@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { Container } from "@/components/ui/Container";
 import { Card } from "@/components/ui/Card";
 import { PageHero } from "@/components/ui/PageHero";
@@ -13,10 +13,11 @@ import {
   OPERATING_PHILOSOPHY,
 } from "@/data/about";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "About Us",
   description: ABOUT_NARRATIVE[0],
-};
+  path: "/about",
+});
 
 /**
  * About Us — /about
@@ -29,7 +30,10 @@ export default function AboutPage() {
       <PageHero title={ABOUT_HERO.title} tagline={ABOUT_HERO.tagline} />
 
       {/* Company narrative */}
-      <section aria-label="Company overview" className="bg-white py-16 lg:py-24">
+      <section
+        aria-label="Company overview"
+        className="bg-white py-16 lg:py-24"
+      >
         <Container size="md">
           <Reveal className="space-y-6">
             {ABOUT_NARRATIVE.map((text, index) => (

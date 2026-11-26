@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { Info, Mail } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Card } from "@/components/ui/Card";
@@ -16,10 +16,11 @@ import {
   TALENT_INVITATION,
 } from "@/data/careers";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Careers",
   description: CAREERS_META_DESCRIPTION,
-};
+  path: "/careers",
+});
 
 /**
  * Careers — /careers

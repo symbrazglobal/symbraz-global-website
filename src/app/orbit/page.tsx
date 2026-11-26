@@ -1,14 +1,14 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/Button";
 import { Layers, ArrowLeft, Mail } from "lucide-react";
 import { CONTACT } from "@/lib/constants";
 
-export const metadata: Metadata = {
-  title: "Symbraz Orbit — Coming Soon",
-  description:
-    "Symbraz Global's upcoming digital product ecosystem designed to scale digital productivity and capabilities.",
-};
+export const metadata = createPageMetadata({
+  title: "Symbraz Orbit - Coming Soon",
+  description: "Symbraz Global's upcoming digital product ecosystem designed to scale digital productivity and capabilities.",
+  path: "/orbit",
+});
 
 export default function OrbitPage() {
   return (

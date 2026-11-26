@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { Info } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Card } from "@/components/ui/Card";
@@ -49,10 +49,11 @@ const CATEGORIES: readonly string[] = [
 /** Approved empty-state message — shown while no articles exist. */
 const EMPTY_STATE = "No articles have been published yet.";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: HERO.title,
   description: META_DESCRIPTION,
-};
+  path: "/insights",
+});
 
 export default function InsightsPage() {
   return (

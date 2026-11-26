@@ -1,14 +1,15 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/Button";
 import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { SERVICES_HERO, SERVICE_MODULES } from "@/data/services";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Services",
   description: SERVICES_HERO.description,
-};
+  path: "/services",
+});
 
 /**
  * Services — /services

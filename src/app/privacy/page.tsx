@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { LegalPage } from "@/components/ui/LegalPage";
 import { PRIVACY_POLICY } from "@/data/legal";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Privacy Policy",
   description: PRIVACY_POLICY.metaDescription,
-};
+  path: "/privacy",
+});
 
 /**
  * Privacy Policy — /privacy

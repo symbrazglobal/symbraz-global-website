@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { ExternalLink, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Card } from "@/components/ui/Card";
@@ -49,7 +49,8 @@ const SOCIAL_LINKS = [
   {
     label: "X",
     href: EXTERNAL_LINKS.TWITTER_X,
-    ariaLabel: "Follow Symbraz Global on X, formerly Twitter (opens in a new tab)",
+    ariaLabel:
+      "Follow Symbraz Global on X, formerly Twitter (opens in a new tab)",
   },
   {
     label: "Facebook",
@@ -58,10 +59,11 @@ const SOCIAL_LINKS = [
   },
 ] as const;
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Contact Us",
   description: META_DESCRIPTION,
-};
+  path: "/contact",
+});
 
 const linkClass =
   "font-semibold text-[#0A117B] underline underline-offset-4 hover:text-[#060A4A]";
@@ -180,10 +182,7 @@ export default function ContactPage() {
       </section>
 
       {/* 3. Official social channels */}
-      <section
-        aria-label={SOCIAL_HEADING}
-        className="bg-white py-16 lg:py-24"
-      >
+      <section aria-label={SOCIAL_HEADING} className="bg-white py-16 lg:py-24">
         <Container size="lg">
           <Reveal>
             <SectionHeader title={SOCIAL_HEADING} />

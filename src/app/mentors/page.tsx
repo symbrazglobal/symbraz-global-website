@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { CheckCircle2, ExternalLink } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Card } from "@/components/ui/Card";
@@ -17,10 +17,11 @@ import {
   MENTOR_APPLICATION,
 } from "@/data/mentors";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Become a Mentor",
   description: MENTORS_META_DESCRIPTION,
-};
+  path: "/mentors",
+});
 
 /**
  * Become a Mentor — /mentors

@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { LegalPage } from "@/components/ui/LegalPage";
 import { TERMS_OF_USE } from "@/data/legal";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Terms of Use",
   description: TERMS_OF_USE.metaDescription,
-};
+  path: "/terms",
+});
 
 /**
  * Terms of Use — /terms

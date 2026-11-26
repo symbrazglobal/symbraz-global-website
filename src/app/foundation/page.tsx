@@ -1,14 +1,14 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/Button";
 import { HeartHandshake, ArrowLeft, Mail } from "lucide-react";
 import { CONTACT } from "@/lib/constants";
 
-export const metadata: Metadata = {
-  title: "Symbraz Global Foundation — Coming Soon",
-  description:
-    "The Symbraz Global Foundation is the non-profit arm of Symbraz Global Limited and will operate on an independent domain in the future.",
-};
+export const metadata = createPageMetadata({
+  title: "Symbraz Global Foundation - Coming Soon",
+  description: "The Symbraz Global Foundation is the non-profit arm of Symbraz Global Limited and will operate on an independent domain in the future.",
+  path: "/foundation",
+});
 
 export default function FoundationPage() {
   return (

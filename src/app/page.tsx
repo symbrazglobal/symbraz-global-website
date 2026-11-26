@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import {
   HeroSection,
   IntroSection,
@@ -12,10 +12,12 @@ import {
 } from "@/components/home";
 import { BRAND } from "@/lib/constants";
 
-export const metadata: Metadata = {
-  title: `${BRAND.NAME_SHORT} — ${BRAND.TAGLINE}`,
+export const metadata = createPageMetadata({
+  title: `${BRAND.NAME_SHORT} - ${BRAND.TAGLINE}`,
   description: BRAND.CENTRAL_NARRATIVE,
-};
+  path: "/",
+});
+
 
 export default function HomePage() {
   return (

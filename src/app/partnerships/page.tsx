@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { CheckCircle2, MessageCircle, Phone } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Card } from "@/components/ui/Card";
@@ -17,10 +17,11 @@ import {
   PARTNERSHIP_CTA,
 } from "@/data/partnerships";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Strategic Partnerships",
   description: PARTNERSHIPS_META_DESCRIPTION,
-};
+  path: "/partnerships",
+});
 
 /**
  * Strategic Partnerships — /partnerships

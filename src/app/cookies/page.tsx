@@ -1,11 +1,14 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { LegalPage } from "@/components/ui/LegalPage";
 import { COOKIE_POLICY } from "@/data/legal";
 
-export const metadata: Metadata = {
+
+export const metadata = createPageMetadata({
   title: "Cookie Policy",
   description: COOKIE_POLICY.metaDescription,
-};
+  path: "/cookies",
+});
+
 
 /**
  * Cookie Policy — /cookies

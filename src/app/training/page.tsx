@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { ChevronDown, ExternalLink, MessageCircle, Phone } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Card } from "@/components/ui/Card";
@@ -17,10 +17,11 @@ import {
   TRAINING_ENQUIRY,
 } from "@/data/training";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Technology Training",
   description: TRAINING_META_DESCRIPTION,
-};
+  path: "/training",
+});
 
 /**
  * Technology Training — /training
