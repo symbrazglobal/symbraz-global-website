@@ -240,7 +240,7 @@ export function Header() {
             {/* ── Brand Logo (Clickable, links to "/") ── */}
             <Link
               href="/"
-              aria-label="Symbraz Global — Return to homepage"
+              aria-label="Symbraz Global - Return to homepage"
               className="flex-shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F66207] focus-visible:ring-offset-2"
             >
               <Image

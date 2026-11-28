@@ -82,7 +82,7 @@ export function Footer() {
                 on dark navy, so it sits on a white plate instead of being inverted. */}
             <Link
               href="/"
-              aria-label="Symbraz Global — Home"
+              aria-label="Symbraz Global - Home"
               className="inline-block mb-5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F66207] focus-visible:ring-offset-2 focus-visible:ring-offset-[#060A4A]"
             >
               <span className="inline-flex items-center rounded-lg bg-white px-3.5 py-2.5">

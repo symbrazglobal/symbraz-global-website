@@ -5,9 +5,9 @@ import { BRAND } from "@/lib/constants";
 import { Header, Footer } from "@/components/layout";
 
 // ---------------------------------------------------------------------------
-// Google Fonts — loaded locally via next/font (no external hotlinking)
-// Heading Font: Plus Jakarta Sans — SemiBold (600), Bold (700), ExtraBold (800)
-// Body Font: Inter — Regular (400), Medium (500)
+// Google Fonts - loaded locally via next/font (no external hotlinking)
+// Heading Font: Plus Jakarta Sans - SemiBold (600), Bold (700), ExtraBold (800)
+// Body Font: Inter - Regular (400), Medium (500)
 // ---------------------------------------------------------------------------
 
 const inter = Inter({
@@ -32,8 +32,8 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(BRAND.DOMAIN),
   title: {
-    default: `${BRAND.NAME_SHORT} — ${BRAND.TAGLINE}`,
-    template: `%s | ${BRAND.NAME_SHORT} — ${BRAND.TAGLINE}`,
+    default: `${BRAND.NAME_SHORT} - ${BRAND.TAGLINE}`,
+    template: `%s | ${BRAND.NAME_SHORT} - ${BRAND.TAGLINE}`,
   },
   description: BRAND.CENTRAL_NARRATIVE,
   keywords: [
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: BRAND.DOMAIN,
     siteName: BRAND.NAME_SHORT,
-    title: `${BRAND.NAME_SHORT} — ${BRAND.TAGLINE}`,
+    title: `${BRAND.NAME_SHORT} - ${BRAND.TAGLINE}`,
     description: BRAND.CENTRAL_NARRATIVE,
     images: [
       {
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${BRAND.NAME_SHORT} — ${BRAND.TAGLINE}`,
+    title: `${BRAND.NAME_SHORT} - ${BRAND.TAGLINE}`,
     description: BRAND.CENTRAL_NARRATIVE,
     images: ["/images/og-image.png"],
   },
