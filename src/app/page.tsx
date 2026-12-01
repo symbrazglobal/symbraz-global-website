@@ -6,6 +6,7 @@ import {
   TechnologyAreasSection,
   WhyChooseSection,
   LearningApproachSection,
+  TeamPreviewSection,
   CorporateSpotlightSection,
   PartnershipsSpotlightSection,
   FinalCtaSection,
@@ -34,6 +35,8 @@ export default function HomePage() {
       <WhyChooseSection />
       {/* 6. Learning approach — Learn. Apply. Grow. */}
       <LearningApproachSection />
+      {/* 6a. Leadership team preview — links to /team */}
+      <TeamPreviewSection />
       {/* 7. Corporate training spotlight */}
       <CorporateSpotlightSection />
       {/* 8. Partnerships spotlight */}

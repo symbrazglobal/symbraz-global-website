@@ -4,6 +4,7 @@ export { WhatWeDoSection } from "./WhatWeDoSection";
 export { TechnologyAreasSection } from "./TechnologyAreasSection";
 export { WhyChooseSection } from "./WhyChooseSection";
 export { LearningApproachSection } from "./LearningApproachSection";
+export { TeamPreviewSection } from "./TeamPreviewSection";
 export { CorporateSpotlightSection } from "./CorporateSpotlightSection";
 export { PartnershipsSpotlightSection } from "./PartnershipsSpotlightSection";
 export { FinalCtaSection } from "./FinalCtaSection";

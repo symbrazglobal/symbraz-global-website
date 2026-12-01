@@ -129,7 +129,13 @@ export function isNavGroup(item: HeaderNavItem): item is HeaderNavGroup {
  *   5. Contact (Direct)
  */
 export const HEADER_NAV: HeaderNavItem[] = [
-  { label: "About", href: "/about" },
+  {
+    label: "About",
+    items: [
+      { label: "About Us", href: "/about" },
+      { label: "Our Team", href: "/team" },
+    ],
+  },
   {
     label: "What We Do",
     items: [
