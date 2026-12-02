@@ -23,38 +23,83 @@ export interface TeamMember {
   title: string | null;
   photo: { src: string; width: number; height: number };
   /** 1-4 for the homepage leadership selection; undefined for everyone else. */
-  leadershipRank?: 1 | 2 | 3 | 4;
+  leadershipRank?: 1 | 2 | 3 | 4 | 5 | 6;
 }
 
-/** All 17 team members — leaders first, then the rest in spreadsheet order. */
+/** All 18 team members — leaders first, then the rest in spreadsheet order. */
 export const TEAM_MEMBERS: readonly TeamMember[] = [
-  {
-    id: "muhammad-hassan",
-    name: "Muhammad Hassan",
-    title: "Director of Partnerships and Resource Mobilization",
-    photo: { src: "/images/team/muhammad hassan.png", width: 571, height: 1000 },
-    leadershipRank: 1,
-  },
+  // {
+  //   id: "muhammad-hassan",
+  //   name: "Muhammad Hassan",
+  //   title: "Director of Partnerships and Resource Mobilization",
+  //   photo: { src: "/images/team/muhammad hassan.png", width: 571, height: 1000 },
+  //   leadershipRank: 1,
+  // },
   {
     id: "ibrahim-babatunde-ibrahim",
     name: "Ibrahim Babatunde Ibrahim",
     title: "Lead / Head of Operations",
-    photo: { src: "/images/team/Ibrahim Babatunde Ibrahim.jpg", width: 800, height: 858 },
-    leadershipRank: 2,
+    photo: {
+      src: "/images/team/Ibrahim Babatunde Ibrahim.jpg",
+      width: 800,
+      height: 858,
+    },
+    leadershipRank: 1,
   },
   {
     id: "jimoh-saburi",
     name: "Jimoh Saburi",
     title: "Programme and Operation Lead",
     photo: { src: "/images/team/Jimoh Saburi.png", width: 750, height: 1000 },
+    leadershipRank: 2,
+  },
+
+  // {
+  //   id: "abdullahi-saudat-kamba",
+  //   name: "Abdullahi Saudat Kamba",
+  //   title: "Brand Consultant",
+  //   photo: { src: "/images/team/Abdullahi Saudat Kamba.png", width: 726, height: 1000 },
+  //   leadershipRank: 5,
+  // },
+  {
+    id: "alliyu-ajagun",
+    name: "Alliyu Ajagun",
+    title: "Lead, Technology & Data Analytics",
+    photo: { src: "/images/team/Alliyu Ajagun.jpeg", width: 707, height: 1000 },
     leadershipRank: 3,
+  },
+  {
+    id: "alhassan-muhammed",
+    name: "Alhassan Muhammed",
+    title: "Lead, People & Administration",
+    photo: {
+      src: "/images/team/Alhassan Muhammed.jpeg",
+      width: 800,
+      height: 675,
+    },
+    leadershipRank: 4,
+  },
+  {
+    id: "victor-nnaemeka-iberi",
+    name: "Victor Nnaemeka Iberi",
+    title: "Software Developer",
+    photo: {
+      src: "/images/team/Victor N. Iberi.jpeg",
+      width: 707,
+      height: 1000,
+    },
+    leadershipRank: 5,
   },
   {
     id: "ordu-ebubendah",
     name: "Ordu Ebubendah",
     title: "Lead, Growth and Communications Department",
-    photo: { src: "/images/team/Ordu Ebubendah-copy.jpeg", width: 772, height: 1000 },
-    leadershipRank: 4,
+    photo: {
+      src: "/images/team/Ordu Ebubendah-copy.jpeg",
+      width: 772,
+      height: 1000,
+    },
+    leadershipRank: 6,
   },
   {
     id: "sani-abdullahi",
@@ -66,25 +111,31 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
     id: "dorcas-abubakar-bishams",
     name: "Dorcas Abubakar Bishams",
     title: "Human Resource",
-    photo: { src: "/images/team/Dorcas Abubakar Bishams.jpg", width: 654, height: 832 },
+    photo: {
+      src: "/images/team/Dorcas Abubakar Bishams.jpg",
+      width: 654,
+      height: 832,
+    },
   },
   {
     id: "aliyu-garba-yusuf",
     name: "Aliyu Garba Yusuf",
     title: "Growth and Communication Strategist",
-    photo: { src: "/images/team/Aliyu Garba Yusuf.jpg", width: 800, height: 675 },
-  },
-  {
-    id: "victor-nnaemeka-iberi",
-    name: "Victor Nnaemeka Iberi",
-    title: "Software Developer Associate",
-    photo: { src: "/images/team/Victor N. Iberi.jpeg", width: 707, height: 1000 },
+    photo: {
+      src: "/images/team/Aliyu Garba Yusuf.jpg",
+      width: 800,
+      height: 675,
+    },
   },
   {
     id: "john-kolawole-motito",
     name: "John Kolawole Motito",
     title: "Growth and Communication Associate",
-    photo: { src: "/images/team/John Kolawole Motito.jpg", width: 668, height: 1000 },
+    photo: {
+      src: "/images/team/John Kolawole Motito.jpg",
+      width: 668,
+      height: 1000,
+    },
   },
   {
     id: "oluwole-omotoso",
@@ -92,43 +143,61 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
     // NOTE: the 'Role/Job Title' cell in the source spreadsheet repeats his name ("Oluwole OMOTOSO"),
     // not a job title. Left empty rather than inventing one — add the real title here when confirmed.
     title: null,
-    photo: { src: "/images/team/Oluwole Omotoso.jpeg", width: 800, height: 837 },
+    photo: {
+      src: "/images/team/Oluwole Omotoso.jpeg",
+      width: 800,
+      height: 837,
+    },
   },
   {
     id: "dorcas-maunido-hunvio",
     name: "Dorcas Maunido Hunvio",
     title: "Data and Business Intelligence Analyst",
-    photo: { src: "/images/team/Dorcas Maunido Hunvio.jpg", width: 800, height: 903 },
-  },
-  {
-    id: "abdullahi-saudat-kamba",
-    name: "Abdullahi Saudat Kamba",
-    title: "Brand Consultant",
-    photo: { src: "/images/team/Abdullahi Saudat Kamba.png", width: 726, height: 1000 },
+    photo: {
+      src: "/images/team/Dorcas Maunido Hunvio.jpg",
+      width: 800,
+      height: 903,
+    },
   },
   {
     id: "alli-gold-chukwugozirimu",
     name: "Alli Gold Chukwugozirimu",
     title: "People and Administration Department",
-    photo: { src: "/images/team/Alli Gold Chukwugozirimu.png", width: 747, height: 1000 },
+    photo: {
+      src: "/images/team/Alli Gold Chukwugozirimu.png",
+      width: 747,
+      height: 1000,
+    },
   },
   {
     id: "chidera-ekeigwe",
     name: "Chidera Ekeigwe",
     title: "People and Administration",
-    photo: { src: "/images/team/Chidera Ekeigwe.jpeg", width: 750, height: 1000 },
+    photo: {
+      src: "/images/team/Chidera Ekeigwe.jpeg",
+      width: 750,
+      height: 1000,
+    },
   },
   {
     id: "victoria-onyemaechi",
     name: "Victoria Onyemaechi",
     title: "Data Analyst",
-    photo: { src: "/images/team/Victoria Onyemaechi.jpg", width: 800, height: 928 },
+    photo: {
+      src: "/images/team/Victoria Onyemaechi.jpg",
+      width: 800,
+      height: 928,
+    },
   },
   {
     id: "godgift-orabelema-fiberesima",
     name: "Godgift Orabelema Fiberesima",
     title: "Data Analyst Associate",
-    photo: { src: "/images/team/Godgift Orabelema Fiberesima.png", width: 750, height: 1000 },
+    photo: {
+      src: "/images/team/Godgift Orabelema Fiberesima.png",
+      width: 750,
+      height: 1000,
+    },
   },
   {
     id: "olufunwa-itunu",
@@ -136,16 +205,26 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
     title: "Growth and Communication Department",
     photo: { src: "/images/team/Olufunwa Itunu.png", width: 800, height: 800 },
   },
+  {
+    id: "faleke-taiwo-semilore",
+    name: "Faleke Taiwo Semilore",
+    title: "Growth and Communication Department",
+    photo: {
+      src: "/images/team/Faleke Taiwo Semilore.png",
+      width: 800,
+      height: 800,
+    },
+  },
 ];
 
 /** The four leaders shown on the homepage and first on /team (ordered by rank). */
 export const LEADERSHIP_TEAM: readonly TeamMember[] = TEAM_MEMBERS.filter(
-  (member) => member.leadershipRank !== undefined
+  (member) => member.leadershipRank !== undefined,
 );
 
 /** Everyone not in the leadership selection, in spreadsheet order. */
 export const OTHER_TEAM_MEMBERS: readonly TeamMember[] = TEAM_MEMBERS.filter(
-  (member) => member.leadershipRank === undefined
+  (member) => member.leadershipRank === undefined,
 );
 
 // ---------------------------------------------------------------------------

@@ -4,11 +4,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { Reveal } from "@/components/ui/Reveal";
 import { TeamMemberCard } from "@/components/ui/TeamMemberCard";
-import {
-  TEAM_PAGE,
-  LEADERSHIP_TEAM,
-  OTHER_TEAM_MEMBERS,
-} from "@/data/team";
+import { TEAM_PAGE, LEADERSHIP_TEAM, OTHER_TEAM_MEMBERS } from "@/data/team";
 
 export const metadata = createPageMetadata({
   title: TEAM_PAGE.title,
@@ -35,16 +31,13 @@ export default function TeamPage() {
           <Reveal>
             <SectionHeader title={TEAM_PAGE.leadershipHeading} />
           </Reveal>
-          <ul
-            role="list"
-            className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"
-          >
+          <ul role="list" className="mt-12 flex flex-wrap justify-center gap-6">
             {LEADERSHIP_TEAM.map((member, index) => (
               <Reveal
                 as="li"
                 key={member.id}
                 delay={index * 80}
-                className="mx-auto flex w-full max-w-sm sm:max-w-none"
+                className="flex w-full max-w-sm sm:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.125rem)]"
               >
                 <TeamMemberCard member={member} accent="orange" />
               </Reveal>
@@ -62,10 +55,7 @@ export default function TeamPage() {
           <Reveal>
             <SectionHeader title={TEAM_PAGE.membersHeading} />
           </Reveal>
-          <ul
-            role="list"
-            className="mt-12 flex flex-wrap justify-center gap-6"
-          >
+          <ul role="list" className="mt-12 flex flex-wrap justify-center gap-6">
             {OTHER_TEAM_MEMBERS.map((member, index) => (
               <Reveal
                 as="li"
