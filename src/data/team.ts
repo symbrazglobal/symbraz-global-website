@@ -112,7 +112,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
     name: "Dorcas Abubakar Bishams",
     title: "Human Resource",
     photo: {
-      src: "/images/team/Dorcas Abubakar Bishams.jpg",
+      src: "/images/team/Dorcas Bishams-2.jpeg",
       width: 654,
       height: 832,
     },
