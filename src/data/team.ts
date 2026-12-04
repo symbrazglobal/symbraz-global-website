@@ -23,10 +23,10 @@ export interface TeamMember {
   title: string | null;
   photo: { src: string; width: number; height: number };
   /** 1-4 for the homepage leadership selection; undefined for everyone else. */
-  leadershipRank?: 1 | 2 | 3 | 4 | 5 | 6;
+  leadershipRank?: 1 | 2 | 3 | 4 | 5 | 6 | 7;
 }
 
-/** All 18 team members — leaders first, then the rest in spreadsheet order. */
+/** All 19 team members — leaders first, then the rest in spreadsheet order. */
 export const TEAM_MEMBERS: readonly TeamMember[] = [
   // {
   //   id: "muhammad-hassan",
@@ -47,10 +47,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
     leadershipRank: 1,
   },
   {
-    id: "jimoh-saburi",
-    name: "Jimoh Saburi",
-    title: "Programme and Operation Lead",
-    photo: { src: "/images/team/Jimoh Saburi.png", width: 750, height: 1000 },
+    id: "maryam-ibrahim-hamza",
+    name: "Maryam Ibrahim Hamza",
+    title: "Lead, Strategy, Technology and Partnerships",
+    photo: {
+      src: "/images/team/Maryam Ibrahim Hamza.jpeg",
+      width: 750,
+      height: 1000,
+    },
     leadershipRank: 2,
   },
 
@@ -80,6 +84,13 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
     leadershipRank: 4,
   },
   {
+    id: "jimoh-saburi",
+    name: "Jimoh Saburi",
+    title: "Programme and Operation Lead",
+    photo: { src: "/images/team/Jimoh Saburi.png", width: 750, height: 1000 },
+    leadershipRank: 5,
+  },
+  {
     id: "victor-nnaemeka-iberi",
     name: "Victor Nnaemeka Iberi",
     title: "Software Developer",
@@ -88,7 +99,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
       width: 707,
       height: 1000,
     },
-    leadershipRank: 5,
+    leadershipRank: 6,
   },
   {
     id: "ordu-ebubendah",
@@ -99,7 +110,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
       width: 772,
       height: 1000,
     },
-    leadershipRank: 6,
+    leadershipRank: 7,
   },
   {
     id: "sani-abdullahi",
